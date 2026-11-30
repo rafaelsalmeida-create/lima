@@ -1,29 +1,39 @@
+body{
+    background-color: antiquewhite;
+}
+button {
+    background-color: blue;
+    color: white;
+    transition: background 0.3s ease; /* duração e efeito */
+    border: none;
+}
+
 button:hover {
-    background-color: BLUE;
+    background-color: red;
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+@keyframes piscar {
+ 0% {opacity: 1;}
+ 50% {opacity: 0;}
+ 100% {opacity: 1;}
+}
+
+div {
+    animation: piscar 2s infinite;
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    text-align: center;
     color: white;
 }
-input:focus {
-    border:2px solid green;
-    background-color: #f0fff0;
+
+img:hover {
+    transform: rotate(20deg);
+    transition: transform 0.5s;
 }
-p:first-child {
-    font-weight: bold;
-}
-p:first-child{
-    color: red
-}
-table {
-    border-collapse: collapse;
-    width: 50%;
-}
-td, th {
-border: 1px solid #333;
-padding: 8px;
-text-align:center;
-}
-tr:nth-child(even) {
-    background-color: #f2f2f2;
-}
-tr:nth-child(old){
-    background-color: #ddd;
+
+div:hover {
+    transform: translate(50px, 20px);
 }

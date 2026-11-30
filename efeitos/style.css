@@ -1,0 +1,38 @@
+button {
+    background: blue;
+    color: white;
+    transition: background 0.3s ease;
+    border: none;
+}
+button:hover {
+    background: darkblue;
+}
+button:hover {
+    background-color: red;
+    cursor: pointer;
+}
+@keyframes piscar {
+    0% {opacity: 1;}
+    50% {opacity: 0;}
+    100% {opacity: 1;}
+}
+
+div {
+    animation: piscar 2s infinite;
+    width: 100px;
+    height:100px;
+    background-color: green;
+    text-align: center;
+    color: white;
+}
+img:hover {
+    transform: rotate(360deg);
+    transition: transform 0.5s;
+}
+button:hover {
+    transform: scale (1.2);
+}
+div:hover {
+    transform: translate
+}
+
